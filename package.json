@@ -1,0 +1,1 @@
+{"description":"TOMORI - みんなの日常を火種に、協力して焚き火を灯す写真共有アプリ","engines":{"node":">=18"},"main":"server.js","name":"tomori","scripts":{"start":"node server.js"},"version":"1.0.0"}
